@@ -1,0 +1,1 @@
+export type GameState = 'WAITING' | 'COMMITTING' | 'BIDDING' | 'DOUBTED' | 'REVEALING' | 'ROUND_RESULT' | 'GAME_OVER';
