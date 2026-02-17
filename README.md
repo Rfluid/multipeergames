@@ -40,6 +40,7 @@ Dice rolls use a **cryptographic commitment scheme**:
 A Brazilian variant of Liar's Dice where players bluff about the total dice on the table. See [full rules](docs/rules/dadinho.md).
 
 **Key rules:**
+
 - Each player starts with N dice (configurable, default 5)
 - Players take turns bidding on the total count of a face value across all players' hidden dice
 - Ones ("Bagos") are wild — they count as any face value
@@ -108,7 +109,7 @@ src/
 │   │       ├── models/            # Game-specific types
 │   │       └── components/        # Game UI components
 │   └── app.routes.ts
-└── styles.css                     # Tailwind CSS + theme
+└── styles.scss                     # Tailwind CSS + theme
 ```
 
 ## Tech Stack
