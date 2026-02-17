@@ -1,4 +1,8 @@
-@import "tailwindcss";
+@use "tailwindcss";
+
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
 
 @theme {
   --color-primary: #6d28d9;
